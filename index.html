@@ -1,0 +1,281 @@
+# Beijing-Summit
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 戰略簡報：北京峰會深度解密</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;900&family=Share+Tech+Mono&display=swap');
+
+        :root {
+            --bg-color: #020b1a; /* 深暗藍色 */
+            --yellow: #ffff00;   /* 亮黃 */
+            --pink: #ff00ff;     /* 亮粉 */
+            --blue: #00e5ff;     /* 亮天藍 */
+            --green: #39ff14;    /* 亮綠 */
+            --white: #ffffff;    /* 亮白 */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            cursor: crosshair;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--white);
+            font-family: 'Noto Sans TC', sans-serif;
+            text-align: center;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* 新聞跑馬燈 */
+        .marquee-top {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #000;
+            color: var(--green);
+            padding: 10px 0;
+            font-family: 'Share Tech Mono', monospace;
+            font-weight: 900;
+            border-bottom: 2px solid var(--blue);
+            z-index: 1000;
+            font-size: 1.1rem;
+        }
+
+        /* 標題區域 */
+        header {
+            padding: 140px 20px 60px;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 4.5rem);
+            color: var(--yellow);
+            text-shadow: 0 0 15px rgba(255, 255, 0, 0.7);
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: var(--blue);
+            font-weight: bold;
+            margin-bottom: 40px;
+        }
+
+        /* 互動區塊 */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding-bottom: 100px;
+        }
+
+        .briefing-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 229, 255, 0.2);
+            border-radius: 10px;
+            margin-bottom: 30px;
+            padding: 30px;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .briefing-card:hover {
+            border-color: var(--pink);
+            box-shadow: 0 0 20px rgba(255, 0, 255, 0.2);
+        }
+
+        .briefing-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--green);
+        }
+
+        .details {
+            display: none;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px dashed var(--blue);
+            color: var(--white);
+            font-size: 1.1rem;
+            text-align: left;
+        }
+
+        .highlight-box {
+            display: inline-block;
+            padding: 2px 10px;
+            margin: 5px;
+            font-weight: 900;
+            border-radius: 4px;
+        }
+
+        .bg-pink { background-color: var(--pink); color: #000; }
+        .bg-blue { background-color: var(--blue); color: #000; }
+        .bg-yellow { background-color: var(--yellow); color: #000; }
+
+        /* 結論 */
+        .verdict-section {
+            margin-top: 60px;
+            padding: 50px;
+            border: 4px double var(--pink);
+            background: rgba(255, 0, 255, 0.05);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); box-shadow: 0 0 30px rgba(255, 0, 255, 0.3); }
+            100% { transform: scale(1); }
+        }
+
+        .verdict-text {
+            font-size: 2.5rem;
+            color: var(--yellow);
+            font-weight: 900;
+        }
+
+        footer {
+            padding: 50px;
+            color: #444;
+            font-size: 0.8rem;
+        }
+
+        .click-hint {
+            color: var(--blue);
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="marquee-top">
+        <marquee scrollamount="12">
+            >>> [SECURITY LEVEL: TOP SECRET] <<< MAY 14-15 BEIJING SUMMIT: GEOPOLITICAL STANDOFF | TAIWAN RED LINE: NON-NEGOTIABLE | RARE EARTHS SUPPLY CHAIN STABILITY AT RISK | AI TECH CONTROLS & SEMICONDUCTOR WARFARE | LIMITED CHANCES OF MAJOR BREAKTHROUGHS !
+        </marquee>
+    </div>
+
+    <header>
+        <h1 id="main-title">2026 BEIJING SUMMIT</h1>
+        <p class="subtitle">中美權力博弈與世界秩序重組</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="briefing-card" onclick="toggleDetails('geo')">
+            <span class="click-hint">SYSTEM: CLICK TO DECRYPT</span>
+            <h2>🌍 地緣政治：紅線與戰略籌碼</h2>
+            <p>涉及台灣、伊朗、俄烏局勢之全面博弈[span_2](start_span)[span_2](end_span)。</p>
+            <div id="geo" class="details">
+                * <span class="highlight-box bg-pink">台灣《紅線》</span>：習近平重申主權底線，嚴禁任何軍事突破[span_3](start_span)[span_3](end_span)。<br>
+                * <span class="highlight-box bg-blue">美方可預測性</span>：川普外交風格對中方長期規劃的干擾與影響[span_4](start_span)[span_4](end_span)。<br>
+                * <span class="highlight-box bg-yellow">區域危機</span>：關於伊朗與俄烏戰爭的終局談判籌碼交換[span_5](start_span)[span_5](end_span)。
+            </div>
+        </div>
+
+        <div class="briefing-card" onclick="toggleDetails('trade')">
+            <span class="click-hint">SYSTEM: CLICK TO DECRYPT</span>
+            <h2>⚖️ 經貿與供應鏈：資源之戰</h2>
+            <p>聚焦稀土出口、貿易往來及全球供應鏈穩定性[span_6](start_span)[span_6](end_span)。</p>
+            <div id="trade" class="details">
+                * <span class="highlight-box bg-yellow">Rare Earths</span>：中方手握稀土底牌，作為經貿談判的核心[span_7](start_span)[span_7](end_span)。<br>
+                * <span class="highlight-box bg-green">供應鏈穩定</span>：雙方在經濟脫鉤與依賴度間的極限拉扯[span_8](start_span)[span_8](end_span)。
+            </div>
+        </div>
+
+        <div class="briefing-card" onclick="toggleDetails('tech')">
+            <span class="click-hint">SYSTEM: CLICK TO DECRYPT</span>
+            <h2>🛡️ AI 科技管控與半導體</h2>
+            <p>數位主權競爭與晶片發展的關鍵十年[span_9](start_span)[span_9](end_span)。</p>
+            <div id="tech" class="details">
+                * <span class="highlight-box bg-blue">半導體晶片</span>：高端製程技術的出口管制與技術自主化[span_10](start_span)[span_10](end_span)。<br>
+                * <span class="highlight-box bg-pink">AI科技管控</span>：人工智慧軍事化與國際規則的主導權爭奪[span_11](start_span)[span_11](end_span)。
+            </div>
+        </div>
+
+        <div class="briefing-card" onclick="toggleDetails('dream')">
+            <span class="click-hint">SYSTEM: CLICK TO DECRYPT</span>
+            <h2>🏆 民族底牌：大夢對決</h2>
+            <p>強國大夢 vs MAGA 美夢：民族自信的終極考驗[span_12](start_span)[span_12](end_span)。</p>
+            <div id="dream" class="details">
+                * <span class="highlight-box bg-yellow">習近平強國夢</span>：中華民族偉大復興的內在自信底牌[span_13](start_span)[span_13](end_span)。<br>
+                * <span class="highlight-box bg-blue">川普 MAGA</span>：美國優先原則下的外交談判邏輯[span_14](start_span)[span_14](end_span)。
+            </div>
+        </div>
+
+        <div class="verdict-section">
+            <span class="verdict-text">Limited chances of major breakthroughs !</span>
+            <p style="margin-top:20px; font-weight:bold;">最終結論：本次峰會傾向於「危機管控」而非「實質和解」[span_15](start_span)[span_15](end_span)。</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Source Data: FAZ, DW, International Official Spokespersons (2026).</p>
+        <p>Optimized for GitHub Pages Deployment</p>
+    </footer>
+
+    <script>
+        // 標題打字效果
+        const titleText = "2026 BEIJING SUMMIT";
+        const titleElement = document.getElementById('main-title');
+        let i = 0;
+        
+        function typeEffect() {
+            if (i < titleText.length) {
+                titleElement.innerHTML += titleText.charAt(i);
+                i++;
+                setTimeout(typeEffect, 100);
+            }
+        }
+        titleElement.innerHTML = "";
+        window.onload = typeEffect;
+
+        // 互動點擊解密
+        function toggleDetails(id) {
+            const el = document.getElementById(id);
+            if (el.style.display === "block") {
+                el.style.display = "none";
+            } else {
+                el.style.display = "block";
+                // 震動效果模擬
+                if (window.navigator.vibrate) window.navigator.vibrate(20);
+            }
+        }
+
+        // 點擊波紋效果
+        document.addEventListener('click', function (e) {
+            let circle = document.createElement('div');
+            circle.style.position = 'fixed';
+            circle.style.width = '20px';
+            circle.style.height = '20px';
+            circle.style.border = '2px solid #ff00ff';
+            circle.style.borderRadius = '50%';
+            circle.style.left = e.clientX + 'px';
+            circle.style.top = e.clientY + 'px';
+            circle.style.transform = 'translate(-50%, -50%)';
+            circle.style.pointerEvents = 'none';
+            circle.style.transition = 'all 0.5s ease-out';
+            document.body.appendChild(circle);
+
+            setTimeout(() => {
+                circle.style.width = '100px';
+                circle.style.height = '100px';
+                circle.style.opacity = '0';
+            }, 10);
+            
+            setTimeout(() => {
+                circle.remove();
+            }, 500);
+        });
+    </script>
+</body>
+</html>
